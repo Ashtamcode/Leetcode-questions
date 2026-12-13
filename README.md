@@ -145,6 +145,7 @@
 | [0721-accounts-merge](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0721-accounts-merge) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ashtamcode/Leetcode-questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ashtamcode/Leetcode-questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ashtamcode/Leetcode-questions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
