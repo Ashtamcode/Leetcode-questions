@@ -90,6 +90,7 @@
 | [0785-is-graph-bipartite](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -259,6 +260,7 @@
 | [0733-flood-fill](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0766-toeplitz-matrix) |
 | [0778-swim-in-rising-water](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0778-swim-in-rising-water) |
+| [0827-making-a-large-island](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1020-number-of-enclaves) |
@@ -339,6 +341,7 @@
 | [0785-is-graph-bipartite](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1020-number-of-enclaves) |
@@ -423,6 +426,7 @@
 | [0733-flood-fill](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0766-toeplitz-matrix) |
 | [0778-swim-in-rising-water](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0778-swim-in-rising-water) |
+| [0827-making-a-large-island](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0827-making-a-large-island) |
 | [0835-image-overlap](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1020-number-of-enclaves) |
@@ -501,6 +505,7 @@
 | [0721-accounts-merge](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0785-is-graph-bipartite) |
+| [0827-making-a-large-island](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1254-number-of-closed-islands) |
