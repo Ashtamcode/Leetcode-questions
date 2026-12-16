@@ -220,6 +220,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0645-set-mismatch) |
 | [0721-accounts-merge](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0721-accounts-merge) |
+| [1051-height-checker](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1051-height-checker) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -264,6 +265,7 @@
 | [0835-image-overlap](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1020-number-of-enclaves) |
+| [1051-height-checker](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1051-height-checker) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1260-shift-2d-grid) |
@@ -477,6 +479,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0387-first-unique-character-in-a-string) |
+| [1051-height-checker](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1051-height-checker) |
 | [1267-count-servers-that-communicate](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1267-count-servers-that-communicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Ashtamcode/Leetcode-questions/tree/master/2960-count-tested-devices-after-test-operations) |
@@ -620,4 +623,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1352-product-of-the-last-k-numbers) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
