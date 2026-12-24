@@ -7,6 +7,7 @@
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -634,4 +635,8 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1051-height-checker) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
