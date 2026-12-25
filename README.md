@@ -321,6 +321,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ashtamcode/Leetcode-questions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Ashtamcode/Leetcode-questions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Ashtamcode/Leetcode-questions/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/Ashtamcode/Leetcode-questions/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -377,6 +378,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/Ashtamcode/Leetcode-questions/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ashtamcode/Leetcode-questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ashtamcode/Leetcode-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -403,6 +405,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/Ashtamcode/Leetcode-questions/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 ## Dynamic Programming
 |  |
 | ------- |
