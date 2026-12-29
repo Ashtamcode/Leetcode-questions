@@ -148,6 +148,7 @@
 | [0500-keyboard-row](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0500-keyboard-row) |
 | [0721-accounts-merge](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0721-accounts-merge) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1202-smallest-string-with-swaps) |
+| [1544-make-the-string-great](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1544-make-the-string-great) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -472,6 +473,7 @@
 | [0636-exclusive-time-of-functions](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0636-exclusive-time-of-functions) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1544-make-the-string-great](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1544-make-the-string-great) |
 | [2104-sum-of-subarray-ranges](https://github.com/Ashtamcode/Leetcode-questions/tree/master/2104-sum-of-subarray-ranges) |
 ## Binary Search Tree
 |  |
