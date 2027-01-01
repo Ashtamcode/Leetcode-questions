@@ -416,6 +416,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0778-swim-in-rising-water) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/Ashtamcode/Leetcode-questions/tree/master/1631-path-with-minimum-effort) |
@@ -663,4 +664,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ashtamcode/Leetcode-questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
